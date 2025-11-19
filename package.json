@@ -1,0 +1,11 @@
+{
+  "name": "sidd-cli",
+  "version": "1.0.0",
+  "bin": {
+    "sidd": "index.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "inquirer": "^9.3.8"
+  }
+}
